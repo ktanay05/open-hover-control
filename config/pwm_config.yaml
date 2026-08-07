@@ -1,0 +1,20 @@
+pwm:
+  frequency_hz: 50
+  duty_range: [0.0, 1.0]
+  pulse_min_us: 1000
+  pulse_max_us: 2000
+  pulse_center_us: 1500
+
+outputs:
+  left_esc:
+    gpio: 18
+    physical_pin: 12
+  right_esc:
+    gpio: 19
+    physical_pin: 35
+  lift_esc:
+    gpio: 13
+    physical_pin: 33
+
+conversion:
+  duty_from_us: "duty = pulse_us / 20000"

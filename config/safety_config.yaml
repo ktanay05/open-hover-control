@@ -1,0 +1,10 @@
+safety:
+  startup_arming_time_s: 3.0
+  failsafe_timeout_s: 0.25
+  arm_channel: 5
+  arm_threshold_us: 1500
+  require_throttle_low_to_arm: true
+  require_lift_low_to_arm: true
+  throttle_low_threshold_us: 1100
+  lift_low_threshold_us: 1100
+  failsafe_output_us: 1000

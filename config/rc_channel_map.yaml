@@ -1,0 +1,15 @@
+receiver: FlySky FS-iA6B
+protocol: iBUS
+uart_device: /dev/ttyAMA0
+baud_rate: 115200
+
+channels:
+  throttle: 3
+  yaw: 4
+  arm: 5
+  lift: 6
+
+ranges:
+  min_us: 1000
+  center_us: 1500
+  max_us: 2000
